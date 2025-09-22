@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Web Page</title>
+</head>
+
+<body>
+
+    <h1>Hello, world!</h1>
+
+    <h2>My Bio</h2>
+    <p style="color:DodgerBlue;">
+        My name is Anna. I am a 3rd-year student in the Capilano University IDEA program.
+        I am from Siberia but have lived in Canada for over 4 years. I like reading, writing, and watching movies.
+        Animation is a big part of my life. And I am very bad at tech. 
+    </p>
+
+    <h2>My Hobbies</h2>
+    <ul>
+        <li><a href="https://baza-knig.club/search/?ask=%D1%84%D1%8D%D0%BD%D1%82%D0%B5%D0%B7%D0%B8" target="_blank">Books</a></li>
+        <li><a href="https://open.spotify.com/" target="_blank">Music</a></li>
+        <li><a href="https://en.renovablesverdes.com/homemade-dream-catcher/" target="_blank">Crafting</a></li>
+    </ul>
+
+    <h2>Top 3 Favorite Things</h2>
+    <ol style="background-color:lightyellow;">
+        <li>Studio Ghibli films</li>
+        <li>Fantasy novels</li>
+        <li>Dreamcatcher making</li>
+    </ol>
+    <img src="ai-generated-8950482_1280.jpg" alt="Description of image" width="300" height="200">
+ <img src="istockphoto-1210557301-612x612.jpg" alt="Description of image" width="300" height="200"> 
+ <img src="istockphoto-181050146-612x612.jpg" alt="Description of image" width="300" height="200">
+ <h2>Contact Me</h2>
+<form>
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name"><br><br>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email"><br><br>
+
+  <button type="submit">Submit</button>
+</form>
+</body>
+</html>
